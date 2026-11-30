@@ -28,10 +28,23 @@ pre: " <b> 1.4. </b> "
   + Learned EC2 concepts: instance types, AMI, EBS volumes, and key pairs.
   + Learned the ways to connect to an instance via SSH.
   + Launched an EC2 instance in the VPC from the previous week.
-  + Connected to the instance via SSH.
+  + Connected to the instance via SSH using MobaXterm.
   + Created and attached an EBS volume, then formatted and mounted it.
 
-*[Insert images here.]*
+**EC2 instance configuration**
+
+| Name             | ec2-instance                     |
+| ---------------- | -------------------------------- |
+| Operating System | Amazon Linux                     |
+| Version          | Amazon Linux 2023 AMI (6.1)      |
+| Instance type    | t3.micro                         |
+| Keypair          | kp-linux (new keypair, RSA type) |
+
+![Figure 4.1. The ec2-instance EC2 instance is in the Running state](/images/1-Worklog/1.4-Week4/ec2-instance-running.png)
+
+**SSH connection with MobaXterm**
+
+![Figure 4.2. Connecting to the EC2 instance via SSH with MobaXterm](/images/1-Worklog/1.4-Week4/mobaxterm-ssh.png)
 
 * **Challenges encountered & solutions:**
   + *(Write the difficulties and how they were solved here.)*

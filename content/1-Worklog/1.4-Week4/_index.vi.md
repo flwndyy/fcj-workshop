@@ -28,13 +28,27 @@ pre: " <b> 1.4. </b> "
   + Tìm hiểu các khái niệm EC2: instance type, AMI, EBS volume và key pair.
   + Tìm hiểu các cách kết nối SSH vào instance.
   + Tạo EC2 instance trong VPC đã dựng ở tuần trước.
-  + Kết nối SSH vào instance.
+  + Kết nối SSH vào instance bằng MobaXterm.
   + Tạo và gắn EBS volume, sau đó format và mount.
 
-*[Chèn hình ảnh tại đây.]*
+**Cấu hình EC2 instance**
+
+| Name             | ec2-instance                     |
+| ---------------- | -------------------------------- |
+| Operating System | Amazon Linux                     |
+| Version          | Amazon Linux 2023 AMI (6.1)      |
+| Instance type    | t3.micro                         |
+| Keypair          | kp-linux (new keypair, RSA type) |
+
+![EC2 instance ec2-instance đang ở trạng thái Running](/images/1-Worklog/1.4-Week4/ec2-instance-running.png)
+
+**Kết nối SSH bằng MobaXterm**
+
+![Kết nối SSH vào EC2 instance bằng MobaXterm](/images/1-Worklog/1.4-Week4/mobaxterm-ssh.png)
 
 * **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+  + Chưa phân biệt được cách kết nối thông qua MobaXterm, sử dụng hệ điều hành Arch Linux thuần để kết nối
+  + Cách giải quyết: Chuyển về lại Windows, tải MobaXterm để kết nối
 
 ---
 

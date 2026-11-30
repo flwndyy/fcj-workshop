@@ -31,10 +31,22 @@ pre: " <b> 1.6. </b> "
   + Configured a bucket policy following the lab.
   + Accessed the bucket from EC2 through the IAM role.
 
-*[Insert images here.]*
+**Creating the S3 bucket**
+
+![Figure 6.1. The doc-example-bucket-111-fmucfcaj bucket was created successfully](/images/1-Worklog/1.6-Week6/s3-bucket-created.png)
+
+**Uploading an object**
+
+![Figure 6.2. The test.html file was uploaded to the bucket successfully](/images/1-Worklog/1.6-Week6/s3-upload-succeeded.png)
+
+**Accessing the object**
+
+![Figure 6.3. Accessing the test.html file in the bucket from the browser](/images/1-Worklog/1.6-Week6/s3-object-access.png)
 
 * **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
+  + Could not use CloudFront because the account has not been verified, and the support case did not help.
+
+    ![Figure 6.4. Error: the account must be verified before adding CloudFront resources](/images/1-Worklog/1.6-Week6/cloudfront-verify-error.png)
 
 ---
 

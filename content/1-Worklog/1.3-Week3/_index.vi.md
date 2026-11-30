@@ -31,10 +31,35 @@ pre: " <b> 1.3. </b> "
   + Cấu hình route table cho public subnet và private subnet.
   + Cấu hình security group để kiểm soát lưu lượng vào và ra.
 
-*[Chèn hình ảnh tại đây.]*
+**Cấu hình VPC**
 
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+Tạo VPC bằng tùy chọn **VPC and more** với các thiết lập sau:
+
+| **Resources to create**              | VPC and more |
+| ------------------------------------ | ------------ |
+| **VPC name**                         | test-vpc          |
+| **IPv4 CIDR block**                  | 10.0.0.0/16  |
+| **Tenancy**                          | Default      |
+| **Number of Availability Zones**     | 2            |
+| **Number of public subnets**         | 2            |
+| **Number of private subnets**        | 2            |
+| **NAT gateways and VPC endpoints**   | None         |
+| **DNS resolution and DNS hostnames** | Enabled      |
+
+
+**Cấu hình Security Group**
+
+Tạo security group `test-sg`
+
+| **Name**                          |test-sg                                             |
+| --------------------------------- | -------------------------------------------------- |
+| **Description**                   | Security group |
+| **VPC**                           |test-vpc                                            |
+| **Inbound rules**                 |                                                    |
+| **SSH (Port 22) Source**          | My IP                                              |
+| **HTTP (Port 80) Source**         | Anywhere IPv4                                      |
+| **HTTPS (Port 443) Source**       | Anywhere IPv4                                      |
+| **Custom TCP (Port 5000) Source** | Anywhere IPv4                                      |
 
 ---
 

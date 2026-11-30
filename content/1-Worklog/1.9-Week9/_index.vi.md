@@ -25,23 +25,56 @@ pre: " <b> 1.9. </b> "
 #### Caching với Amazon ElastiCache và CloudFront
 
 * **Những việc đã làm?**
-  + Tìm hiểu ElastiCache cho Redis và Memcached.
-  + Tạo ElastiCache cluster theo lab.
+  + Tìm hiểu ElastiCache cho Redis và các chiến lược caching.
+  + Cài đặt và cấu hình AWS CLI (`aws configure`) trên máy tính.
+  + Tạo ElastiCache subnet group bằng console và bằng AWS CLI.
+  + Tạo Redis cache cluster `my-cluster` bằng AWS CLI và kiểm tra trạng thái trên console.
+  + Cấu hình security group cho Redis (cổng 6379).
+  + Dùng `describe-cache-clusters` để xem thông tin node và endpoint của cluster.
+  + Dùng Boto3 (Python) để tạo replication group ở chế độ cluster mode disabled và cluster mode enabled.
   + Tìm hiểu CloudFront: distribution, origin và edge location.
-  + Tạo CloudFront distribution với S3 origin.
-  + Kiểm tra nội dung được phân phối từ edge và được cache.
 
-*[Chèn hình ảnh tại đây.]*
+**Tạo ElastiCache subnet group**
+
+![Tạo subnet group elasticache-subnet thành công trên console](/images/1-Worklog/1.9-Week9/elasticache-subnet-group-console.png)
+
+![Lỗi khi tạo cache subnet group bằng AWS CLI](/images/1-Worklog/1.9-Week9/cli-subnet-group-errors.png)
+
+![Tạo cache subnet group mysubnetgroup bằng AWS CLI thành công](/images/1-Worklog/1.9-Week9/cli-subnet-group-created.png)
+
+**Tạo Redis cache cluster**
+
+![Tạo cache cluster my-cluster bằng AWS CLI](/images/1-Worklog/1.9-Week9/cli-create-cache-cluster.png)
+
+![Danh sách Redis OSS caches trên ElastiCache](/images/1-Worklog/1.9-Week9/redis-caches-list.png)
+
+**Cấu hình security group cho Redis**
+
+![Thêm inbound rule cho cổng 6379 trong security group](/images/1-Worklog/1.9-Week9/security-group-redis-6379.png)
+
+**Xem thông tin cluster**
+
+![Dùng describe-cache-clusters để xem thông tin node và endpoint](/images/1-Worklog/1.9-Week9/cli-describe-cache-clusters.png)
+
+**Tạo replication group bằng Boto3**
+
+![Tạo replication group ở chế độ cluster mode disabled bằng Python](/images/1-Worklog/1.9-Week9/python-cluster-mode-disabled.png)
+
+![Tạo replication group ở chế độ cluster mode enabled bằng Python](/images/1-Worklog/1.9-Week9/python-cluster-mode-enabled.png)
+
+![Chạy script UserAndUserGroups.py](/images/1-Worklog/1.9-Week9/python-user-groups.png)
 
 * **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+  + Do thay đổi về giao diện, nên gặp khó khăn khi tạo cluster (disabled lẫn enabled), tuy nhiên với sự trợ giúp, đã có thể thực hiện được một cách đầy đủ
+  + Mặc dù kết nối được vào Elasticache (disabed cluster lẫn enabled cluster), tuy nhiên lại không thể set/get string hay những phần ở sau workshop
 
 ---
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu các chiến lược caching và khi nào nên dùng cache.
-* Tạo ElastiCache cluster và kết nối từ EC2.
-* Hiểu CloudFront: distribution, origin, edge location và cache behavior.
-* Phân phối nội dung tĩnh từ S3 qua CloudFront.
-* So sánh caching ở tầng dữ liệu (ElastiCache) với caching tại edge (CloudFront).
+* Hiểu caching ở tầng dữ liệu và các chiến lược caching.
+* Cài đặt và cấu hình AWS CLI trên máy tính.
+* Tạo ElastiCache subnet group và Redis cache cluster bằng console và AWS CLI.
+* Cấu hình security group cho Redis (cổng 6379) và xem endpoint của cluster.
+* Dùng Boto3 để tạo replication group ở chế độ cluster mode disabled và enabled.
+* Hiểu CloudFront: distribution, origin và edge location.

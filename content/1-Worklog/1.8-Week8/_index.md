@@ -25,13 +25,43 @@ pre: " <b> 1.8. </b> "
 #### Amazon CloudWatch
 
 * **What was done?**
-  + Learned CloudWatch metrics, logs, dashboards, and alarms.
-  + Learned how to send application logs to CloudWatch Logs.
-  + Created a CloudWatch dashboard following the lab.
-  + Created alarms for EC2 and RDS (for example CPU utilization).
-  + Configured notifications and tested that the alarm fires.
+  + Learned CloudWatch metrics, logs, and alarms.
+  + Deployed the lab environment with the `FCJ-CloudWatch-Workshop` CloudFormation stack (5 EC2 instances).
+  + Viewed the default EC2 metrics such as CPUUtilization and EBSWriteBytes.
+  + Used metric math (`SEARCH`, `SORT`) to query and compare metrics across instances.
+  + Viewed the metrics sent by the CloudWatch Agent, such as `mem_used_percent`, `disk_used_percent`, and `procstat_memory_rss`.
+  + Set the retention of the `/ec2/linux/var/log/messages` log group to 1 week.
+  + Created the `PythonApplicationErrorAlarm` alarm and received notifications through Amazon SNS (confirmed the subscription by email).
 
-*[Insert images here.]*
+**Deploying the lab environment with CloudFormation**
+
+![Figure 8.1. The FCJ-CloudWatch-Workshop CloudFormation stack in CREATE_COMPLETE status](/images/1-Worklog/1.8-Week8/cloudformation-stack.png)
+
+**Viewing EC2 metrics in CloudWatch**
+
+![Figure 8.2. The EBSWriteBytes metric of the EC2 instances](/images/1-Worklog/1.8-Week8/ec2-metric-ebswritebytes.png)
+
+![Figure 8.3. Graph of the CPUUtilization and EBSWriteBytes metrics](/images/1-Worklog/1.8-Week8/ec2-metrics-cpu-ebs.png)
+
+**Querying metrics with Search and metric math**
+
+![Figure 8.4. Using SEARCH to view the disk_used_percent and mem_used_percent metrics](/images/1-Worklog/1.8-Week8/search-disk-mem-used.png)
+
+![Figure 8.5. Using SEARCH together with SORT to get the top 3 instances](/images/1-Worklog/1.8-Week8/math-search-sort-top3.png)
+
+**Metrics from the CloudWatch Agent**
+
+![Figure 8.6. The procstat_memory_rss metric sent by the CloudWatch Agent](/images/1-Worklog/1.8-Week8/cwagent-procstat-memory.png)
+
+**Configuring log group retention**
+
+![Figure 8.7. Updating the retention of the /ec2/linux/var/log/messages log group](/images/1-Worklog/1.8-Week8/log-group-retention.png)
+
+**Creating an alarm and SNS notifications**
+
+![Figure 8.8. The PythonApplicationErrorAlarm alarm was created successfully](/images/1-Worklog/1.8-Week8/python-error-alarm.png)
+
+![Figure 8.9. The SNS subscription was confirmed](/images/1-Worklog/1.8-Week8/sns-subscription-confirmed.png)
 
 * **Challenges encountered & solutions:**
   + *(Write the difficulties and how they were solved here.)*
@@ -40,8 +70,9 @@ pre: " <b> 1.8. </b> "
 
 ### Week 8 Achievements:
 
-* Understood CloudWatch metrics, logs, dashboards, and alarms.
-* Built a dashboard to monitor EC2 and RDS.
-* Created alarms with notifications for CPU usage and other key metrics.
-* Sent application logs to CloudWatch Logs and set a retention period.
-* Learned how monitoring helps detect problems and control cost.
+* Understood CloudWatch metrics, logs, and alarms.
+* Deployed the lab environment with CloudFormation and viewed the default EC2 metrics.
+* Used Search and metric math to query and compare metrics across instances.
+* Viewed the metrics sent by the CloudWatch Agent (memory, disk, and processes).
+* Configured log group retention to control log storage cost.
+* Created a log-based alarm and received notifications through Amazon SNS.

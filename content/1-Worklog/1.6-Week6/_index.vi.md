@@ -31,10 +31,22 @@ pre: " <b> 1.6. </b> "
   + Cấu hình bucket policy theo lab.
   + Truy cập bucket từ EC2 thông qua IAM role.
 
-*[Chèn hình ảnh tại đây.]*
+**Tạo S3 bucket**
+
+![Tạo bucket doc-example-bucket-111-fmucfcaj thành công](/images/1-Worklog/1.6-Week6/s3-bucket-created.png)
+
+**Upload object**
+
+![Upload file test.html lên bucket thành công](/images/1-Worklog/1.6-Week6/s3-upload-succeeded.png)
+
+**Truy cập object**
+
+![Truy cập file test.html trong bucket từ trình duyệt](/images/1-Worklog/1.6-Week6/s3-object-access.png)
 
 * **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+  + Không thể sử dụng được dịch vụ CloudFront do account chưa được verify, case support không hỗ trợ
+
+    ![Lỗi account phải được verify trước khi thêm tài nguyên CloudFront](/images/1-Worklog/1.6-Week6/cloudfront-verify-error.png)
 
 ---
 

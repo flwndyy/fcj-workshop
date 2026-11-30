@@ -31,7 +31,38 @@ pre: " <b> 1.3. </b> "
   + Configured route tables for the public and private subnets.
   + Configured security groups to control inbound and outbound traffic.
 
-*[Insert images here.]*
+**VPC configuration**
+
+Created the VPC with the **VPC and more** option using the following settings:
+
+| **Resources to create**              | VPC and more |
+| ------------------------------------ | ------------ |
+| **VPC name**                         | rds          |
+| **IPv4 CIDR block**                  | 10.0.0.0/16  |
+| **Tenancy**                          | Default      |
+| **Number of Availability Zones**     | 2            |
+| **Number of public subnets**         | 2            |
+| **Number of private subnets**        | 2            |
+| **NAT gateways and VPC endpoints**   | None         |
+| **DNS resolution and DNS hostnames** | Enabled      |
+
+![Figure 3.1. Details of the rds-vpc VPC](/images/1-Worklog/1.3-Week3/vpc-details.png)
+
+**Security group configuration**
+
+Created the `ec2-sg` security group for EC2 instances that connect to RDS:
+
+| **Name**                          | ec2-sg                                             |
+| --------------------------------- | -------------------------------------------------- |
+| **Description**                   | Security group for EC2 instances connecting to RDS |
+| **VPC**                           | rds-vpc                                            |
+| **Inbound rules**                 |                                                    |
+| **SSH (Port 22) Source**          | My IP                                              |
+| **HTTP (Port 80) Source**         | Anywhere IPv4                                      |
+| **HTTPS (Port 443) Source**       | Anywhere IPv4                                      |
+| **Custom TCP (Port 5000) Source** | Anywhere IPv4                                      |
+
+![Figure 3.2. The ec2-sg security group was created successfully](/images/1-Worklog/1.3-Week3/ec2-sg-created.png)
 
 * **Challenges encountered & solutions:**
   + *(Write the difficulties and how they were solved here.)*

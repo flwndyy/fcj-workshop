@@ -26,6 +26,6 @@ Worklog kéo dài **11 tuần, từ 14/09/2026 đến 30/11/2026**, với nội 
 
 **Tuần 9:** [Caching với Amazon ElastiCache và CloudFront](1.9-week9/)
 
-**Tuần 10:** [AI Exam Maker: Thiết lập hạ tầng](1.10-week10/)
+**Tuần 10:** [AI Exam Maker: Lập trình nền tảng ứng dụng](1.10-week10/)
 
-**Tuần 11:** [AI Exam Maker: Hoàn thiện, demo và dọn dẹp](1.11-week11/)
+**Tuần 11:** [AI Exam Maker: Lập trình tính năng và kiểm thử](1.11-week11/)

@@ -8,28 +8,28 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Objectives:
 
-* Complete monitoring and cost controls, test end to end, and prepare the demo.
-* Clean up AWS resources after the demo.
+* Implement the main features of the workflow: review, approval, exam assembly, and export.
+* Test the application and fix bugs.
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Set up CloudWatch alarms, SNS notifications, and AWS Budgets | 11/23/2026 | 11/23/2026 | <https://000008.awsfcaj.com/> |
-| 3 | - Test the main demo flow end to end and fix bugs | 11/24/2026 | 11/24/2026 | <https://app.khaothiai.xyz> |
-| 4 | - Test database restore and check the budget | 11/25/2026 | 11/25/2026 |  |
-| 5 | - Prepare the demo and the presentation | 11/26/2026 | 11/26/2026 | <https://app.khaothiai.xyz> |
-| 6 | - Demo, then clean up AWS resources | 11/27/2026 | 11/27/2026 |  |
+| 2 | - Implement the state machines for questions and exams, and the audit log | 11/23/2026 | 11/23/2026 |  |
+| 3 | - Build the question review and exam review screens | 11/24/2026 | 11/24/2026 |  |
+| 4 | - Build the worker that processes AI jobs and the job status screens | 11/25/2026 | 11/25/2026 |  |
+| 5 | - Build the exam composer and the exam export | 11/26/2026 | 11/26/2026 |  |
+| 6 | - Test the main flow, fix bugs, and review the week | 11/27/2026 | 11/27/2026 |  |
 
 ### Detailed Content:
 
-#### AI Exam Maker: Completion, Demo, and Cleanup
+#### AI Exam Maker: Feature Development and Testing
 
 * **What was done?**
-  + Created CloudWatch alarms and SNS email notifications.
-  + Tested the main demo flow from AI question generation to exam publication and export.
-  + Tested restoring the database from a snapshot.
-  + Prepared the demo script and the presentation.
-  + Presented the demo.
+  + Implemented the state machines for questions and exams, and the audit log.
+  + Built the review and approval screens for questions and exam versions.
+  + Built the worker that processes AI generation jobs and the job status screens.
+  + Built the exam composer and the export of the student paper and the answer document.
+  + Tested the main flow and fixed the bugs found.
 
 *[Insert images here.]*
 
@@ -40,8 +40,8 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Achievements:
 
-* Set up CloudWatch alarms, SNS email notifications, and AWS Budgets alerts at 50%, 80%, and 100%.
-* Tested the main demo flow end to end and fixed bugs.
-* Tested the database restore and checked that spending stays within the budget.
-* Prepared the demo and the presentation.
-* Cleaned up AWS resources after the demo to avoid unnecessary charges.
+* Implemented the question and exam workflows with explicit states and an audit log.
+* Built the review, approval, exam composer, and export features.
+* Built the worker that processes AI jobs asynchronously and the job status screens.
+* Tested the main flow end to end and fixed bugs.
+* Understood how the application fits together with the AWS infrastructure set up by the teammates.

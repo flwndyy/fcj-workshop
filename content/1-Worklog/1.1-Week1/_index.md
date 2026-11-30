@@ -22,8 +22,6 @@ pre: " <b> 1.1. </b> "
 
 ### Detailed Content:
 
-#### Getting acquainted and internship rules
-
 * **What was done?**
   + Met FCAJ members and mentors and learned how the program is organized.
   + Read and noted the internship unit rules and regulations.
