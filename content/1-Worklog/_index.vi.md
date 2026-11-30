@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 Worklog kéo dài **11 tuần, từ 14/09/2026 đến 30/11/2026**, với nội dung các tuần như sau:
 
-**Tuần 1:** [Làm quen với AWS, tạo tài khoản, Console và CLI](1.1-week1/)
+**Tuần 1:** [Làm quen với AWS, tạo tài khoản, quản lý chi phí và hỗ trợ](1.1-week1/)
 
 **Tuần 2:** [Quản lý danh tính và quyền truy cập (IAM)](1.2-week2/)
 

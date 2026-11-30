@@ -20,65 +20,16 @@ pre: " <b> 1.2. </b> "
 | 5 | - **Practice:** enable MFA, test permissions with different users | 09/24/2026 | 09/24/2026 | <https://000002.awsfcaj.com/> |
 | 6 | - Review and take notes | 09/25/2026 | 09/25/2026 |  |
 
-### Daily Learning Outcomes:
+### Detailed Content:
 
-#### 📌 Monday (09/21/2026) - IAM concepts
+#### Identity and Access Management (IAM)
 
-* **What did we do today?**
+* **What was done?**
   + Reviewed week 1 and learned IAM core concepts: users, groups, roles, and policies.
-  + Understood how access is evaluated: default deny, explicit allow, and explicit deny.
-
-*[Insert images here.]*
-
-* **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
-
----
-
-#### 📌 Tuesday (09/22/2026) - Policy structure and least privilege
-
-* **What did we do today?**
   + Read the JSON structure of a policy: Effect, Action, Resource, and Condition.
-  + Applied the least privilege principle when choosing permissions.
-
-*[Insert images here.]*
-
-* **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
-
----
-
-#### 📌 Wednesday (09/23/2026) - Practice: IAM users and groups
-
-* **What did we do today?**
   + Created IAM users and groups following the lab.
-  + Attached AWS managed policies and wrote a custom policy.
-
-*[Insert images here.]*
-
-* **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
-
----
-
-#### 📌 Thursday (09/24/2026) - Practice: MFA and permission testing
-
-* **What did we do today?**
   + Enabled MFA for the users.
   + Signed in as different users to verify that each one has only the permissions granted.
-
-*[Insert images here.]*
-
-* **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
-
----
-
-#### 📌 Friday (09/25/2026) - Review and take notes
-
-* **What did we do today?**
-  + Summarized what was learned this week and organized notes.
-  + Wrote the worklog and cleaned up test resources to avoid unnecessary charges.
 
 *[Insert images here.]*
 

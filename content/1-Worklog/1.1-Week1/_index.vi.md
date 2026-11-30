@@ -22,8 +22,6 @@ pre: " <b> 1.1. </b> "
 
 ### Nội dung chi tiết:
 
-#### Làm quen và nội quy thực tập
-
 * **Những việc đã làm?**
   + Gặp gỡ các thành viên, mentor FCAJ và tìm hiểu cách chương trình vận hành.
   + Đọc và ghi chú nội quy, quy định tại đơn vị thực tập.

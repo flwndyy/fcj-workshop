@@ -20,65 +20,16 @@ pre: " <b> 1.4. </b> "
 | 5 | - **Practice:** connect via SSH and attach an EBS volume | 10/08/2026 | 10/08/2026 | <https://000004.awsfcaj.com/> |
 | 6 | - Review and take notes | 10/09/2026 | 10/09/2026 |  |
 
-### Daily Learning Outcomes:
+### Detailed Content:
 
-#### 📌 Monday (10/05/2026) - EC2 fundamentals
+#### Amazon EC2
 
-* **What did we do today?**
+* **What was done?**
   + Learned EC2 concepts: instance types, AMI, EBS volumes, and key pairs.
-  + Understood the pricing models of EC2.
-
-*[Insert images here.]*
-
-* **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
-
----
-
-#### 📌 Tuesday (10/06/2026) - SSH access and Elastic IP
-
-* **What did we do today?**
   + Learned the ways to connect to an instance via SSH.
-  + Learned about Elastic IP and when it is charged.
-
-*[Insert images here.]*
-
-* **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
-
----
-
-#### 📌 Wednesday (10/07/2026) - Practice: launch an EC2 instance
-
-* **What did we do today?**
   + Launched an EC2 instance in the VPC from the previous week.
-  + Chose the AMI, instance type, key pair, and security group.
-
-*[Insert images here.]*
-
-* **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
-
----
-
-#### 📌 Thursday (10/08/2026) - Practice: SSH and EBS
-
-* **What did we do today?**
   + Connected to the instance via SSH.
   + Created and attached an EBS volume, then formatted and mounted it.
-
-*[Insert images here.]*
-
-* **Challenges encountered & solutions:**
-  + *(Write the difficulties and how they were solved here.)*
-
----
-
-#### 📌 Friday (10/09/2026) - Review and take notes
-
-* **What did we do today?**
-  + Summarized what was learned this week and organized notes.
-  + Wrote the worklog and cleaned up test resources to avoid unnecessary charges.
 
 *[Insert images here.]*
 

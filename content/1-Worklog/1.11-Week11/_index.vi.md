@@ -20,65 +20,16 @@ pre: " <b> 1.11. </b> "
 | 5 | - Chuẩn bị demo và bài thuyết trình | 26/11/2026 | 26/11/2026 | <https://app.khaothiai.xyz> |
 | 6 | - Demo, sau đó dọn dẹp tài nguyên AWS | 27/11/2026 | 27/11/2026 |  |
 
-### Nội dung chi tiết theo từng ngày:
+### Nội dung chi tiết:
 
-#### 📌 Thứ 2 (23/11/2026) - Giám sát và kiểm soát chi phí
+#### AI Exam Maker: Hoàn thiện, demo và dọn dẹp
 
-* **Hôm nay đã làm gì?**
+* **Những việc đã làm?**
   + Tạo CloudWatch alarm và thông báo email qua SNS.
-  + Thiết lập cảnh báo AWS Budgets ở mức 50%, 80% và 100%.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 3 (24/11/2026) - Kiểm thử end-to-end
-
-* **Hôm nay đã làm gì?**
   + Kiểm thử luồng demo chính từ sinh câu hỏi bằng AI đến xuất bản và xuất đề thi.
-  + Sửa các lỗi phát hiện trong quá trình kiểm thử.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 4 (25/11/2026) - Khôi phục database và kiểm tra ngân sách
-
-* **Hôm nay đã làm gì?**
   + Kiểm thử khôi phục database từ snapshot.
-  + Kiểm tra chi tiêu so với ngân sách 200 USD.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 5 (26/11/2026) - Chuẩn bị demo
-
-* **Hôm nay đã làm gì?**
   + Chuẩn bị kịch bản demo và bài thuyết trình.
-  + Chạy thử luồng demo.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 6 (27/11/2026) - Demo và dọn dẹp
-
-* **Hôm nay đã làm gì?**
   + Trình bày demo.
-  + Dọn dẹp tài nguyên AWS để tránh phát sinh chi phí không cần thiết.
 
 *[Chèn hình ảnh tại đây.]*
 

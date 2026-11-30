@@ -20,65 +20,16 @@ pre: " <b> 1.6. </b> "
 | 5 | - **Thực hành:** cấu hình bucket policy và truy cập từ EC2 | 22/10/2026 | 22/10/2026 | <https://000057.awsfcaj.com/> |
 | 6 | - Tổng kết và ghi chú | 23/10/2026 | 23/10/2026 |  |
 
-### Nội dung chi tiết theo từng ngày:
+### Nội dung chi tiết:
 
-#### 📌 Thứ 2 (19/10/2026) - Kiến thức nền tảng về S3
+#### Amazon S3
 
-* **Hôm nay đã làm gì?**
+* **Những việc đã làm?**
   + Tìm hiểu các khái niệm S3: bucket, object, key và mô hình độ bền dữ liệu.
-  + So sánh các storage class của S3.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 3 (20/10/2026) - Kiểm soát truy cập và versioning
-
-* **Hôm nay đã làm gì?**
   + Tìm hiểu bucket policy và Block Public Access.
-  + Tìm hiểu cách versioning bảo vệ khi xoá nhầm.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 4 (21/10/2026) - Thực hành: bucket và object
-
-* **Hôm nay đã làm gì?**
   + Tạo bucket và upload object từ console lẫn CLI.
-  + Bật versioning và thử khôi phục phiên bản trước.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 5 (22/10/2026) - Thực hành: bucket policy và truy cập từ EC2
-
-* **Hôm nay đã làm gì?**
   + Cấu hình bucket policy theo lab.
   + Truy cập bucket từ EC2 thông qua IAM role.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 6 (23/10/2026) - Tổng kết và ghi chú
-
-* **Hôm nay đã làm gì?**
-  + Tổng hợp kiến thức đã học trong tuần và sắp xếp ghi chú.
-  + Viết worklog và dọn dẹp tài nguyên thử nghiệm để tránh phát sinh chi phí.
 
 *[Chèn hình ảnh tại đây.]*
 

@@ -20,65 +20,16 @@ pre: " <b> 1.2. </b> "
 | 5 | - **Thực hành:** bật MFA, kiểm tra quyền với các user khác nhau | 24/09/2026 | 24/09/2026 | <https://000002.awsfcaj.com/> |
 | 6 | - Tổng kết và ghi chú | 25/09/2026 | 25/09/2026 |  |
 
-### Nội dung chi tiết theo từng ngày:
+### Nội dung chi tiết:
 
-#### 📌 Thứ 2 (21/09/2026) - Khái niệm IAM
+#### Quản lý danh tính và quyền truy cập (IAM)
 
-* **Hôm nay đã làm gì?**
+* **Những việc đã làm?**
   + Ôn lại tuần 1 và tìm hiểu các khái niệm cốt lõi của IAM: user, group, role, policy.
-  + Hiểu cách quyền được đánh giá: mặc định từ chối, cho phép tường minh và từ chối tường minh.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 3 (22/09/2026) - Cấu trúc policy và least privilege
-
-* **Hôm nay đã làm gì?**
   + Đọc cấu trúc JSON của policy: Effect, Action, Resource và Condition.
-  + Áp dụng nguyên tắc least privilege khi chọn quyền.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 4 (23/09/2026) - Thực hành: IAM user và group
-
-* **Hôm nay đã làm gì?**
   + Tạo IAM user và group theo lab.
-  + Gắn các AWS managed policy và viết một custom policy.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 5 (24/09/2026) - Thực hành: MFA và kiểm tra quyền
-
-* **Hôm nay đã làm gì?**
   + Bật MFA cho các user.
   + Đăng nhập bằng các user khác nhau để kiểm tra mỗi user chỉ có đúng quyền được cấp.
-
-*[Chèn hình ảnh tại đây.]*
-
-* **Khó khăn gặp phải & cách giải quyết:**
-  + *(Ghi các khó khăn và cách xử lý tại đây.)*
-
----
-
-#### 📌 Thứ 6 (25/09/2026) - Tổng kết và ghi chú
-
-* **Hôm nay đã làm gì?**
-  + Tổng hợp kiến thức đã học trong tuần và sắp xếp ghi chú.
-  + Viết worklog và dọn dẹp tài nguyên thử nghiệm để tránh phát sinh chi phí.
 
 *[Chèn hình ảnh tại đây.]*
 

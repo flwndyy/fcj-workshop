@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 The worklog covers **11 weeks, from 14/09/2026 to 30/11/2026**, with weekly contents as follows:
 
-**Week 1:** [Getting familiar with AWS, creating an account, Console and CLI](1.1-week1/)
+**Week 1:** [Getting familiar with AWS, creating an account, cost management, and support](1.1-week1/)
 
 **Week 2:** [Identity and Access Management (IAM)](1.2-week2/)
 
