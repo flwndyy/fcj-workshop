@@ -1,7 +1,7 @@
 ---
 title: "Event 2"
 date: 2024-01-01
-weight: 1
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
@@ -10,113 +10,64 @@ pre: " <b> 4.2. </b> "
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Follow AWS Cloud and AI Day Hanoi, the one-day AWS event on cloud and AI, through a watch party in Ho Chi Minh City
+- Learn about the latest AWS directions in agentic AI, data analytics, cloud migration, and modern application development
+- Hear the keynote from AWS leaders and guests on how AWS helps builders turn ideas into real products
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+Keynote speakers of AWS Cloud and AI Day Hanoi:
 
-### Key Highlights
+- **H.E. Hoang Minh** - Deputy Minister of Science and Technology
+- **H.E. Jennifer Wicks** - U.S. Ambassador to Vietnam
+- **Dr. Werner Vogels** - CTO, Amazon.com
+- **Eric Yeo** - Country General Manager, Malaysia, Vietnam, Indochina, AWS
+- **Mai Le** - Director of Product Management, Katalon
+- **Dr. Jens Lottner** - Chief Executive Officer, Techcombank
 
-#### Identifying the drawbacks of legacy application architecture
+### Key Content
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+#### About the event
 
-#### Transitioning to modern application architecture – Microservices
+- A free, one-day event organized directly by Amazon Web Services in Hanoi on September 29, 2026, and screened as a watch party in Ho Chi Minh City, for developers, IT leaders modernizing infrastructure, and business decision-makers exploring AI.
+- Main topics: agentic AI, data analytics, cloud migration, industry solutions, and modern application development.
+- Over 30 sessions with customer success stories and cloud solutions.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+#### Keynote
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+- Theme: “What if we asked ourselves, ‘Why not make every idea possible?’”
+- Covered AWS tools and resources for builders, real customer milestones, how AWS uses agentic systems to empower developers and modernize workloads, and how the newest AWS innovations help businesses build, scale, and transform.
 
-#### Domain-Driven Design (DDD)
+#### Agenda
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+| Time | Activity |
+| --- | --- |
+| 07:30 | Registration |
+| 09:00 | Keynote |
+| 10:15 | Networking break |
+| 11:00 | Sessions |
+| 12:05 | Networking lunch |
+| 13:10 | Sessions |
+| 14:50 | Networking break |
+| 15:20 | Sessions |
+| 17:00 | Event close |
 
-#### Event-Driven Architecture
+#### Event highlights
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+- **Startup Zone:** business content and demos from AWS startup customers in Fintech, AI, and Commerce.
+- **Developer Community Zone:** a place to connect with peers and AWS communities.
 
-#### Compute Evolution
+### Lessons Learned
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- Learned more about AWS technologies and how to apply them, and how to make full use of AWS resources and services.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+- A new experience that taught me a lot.
+- Got to talk with seniors and peers in the same field, and heard different perspectives on the profession.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Photos from the event
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+![Figure 4.2.1. Taking a photo with a friend at AWS Cloud and AI Day](/images/4-EventParticipated/4.2-Event2/event2-selfie.jpg)
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Figure 4.2.2. Group photo of the event attendees](/images/4-EventParticipated/4.2-Event2/event2-group-photo.jpg)
