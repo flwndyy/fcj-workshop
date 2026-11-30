@@ -1,0 +1,9 @@
+{{- /* Prefix root-relative image paths (/images/..., /static/images/...) with the site's baseURL path so they work under a sub-path such as /fcj-workshop/ on GitHub Pages. */ -}}
+{{- $dest := .Destination -}}
+{{- if hasPrefix $dest "/static/" -}}
+  {{- $dest = strings.TrimPrefix "/static" $dest -}}
+{{- end -}}
+{{- if and (hasPrefix $dest "/") (not (hasPrefix $dest "//")) -}}
+  {{- $dest = strings.TrimPrefix "/" $dest | relURL -}}
+{{- end -}}
+<img src="{{ $dest | safeURL }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}>
