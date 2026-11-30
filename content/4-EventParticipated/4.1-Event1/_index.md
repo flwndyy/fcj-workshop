@@ -6,121 +6,67 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Fireside Chat with Dr. Werner Vogels: The Renaissance Developer & Building at Scale”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Hear directly from Dr. Werner Vogels, CTO of Amazon, about how to build systems at scale
+- Understand how the role of the software engineer is changing as AI automates more day-to-day coding
+- Learn what qualities help a developer stay relevant in the AI era
 
-### Speakers
+### Speaker
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Dr. Werner Vogels** - Chief Technology Officer and Vice President, Amazon
 
-### Key Highlights
+### Key Content
 
-#### Identifying the drawbacks of legacy application architecture
+#### Building core technology when off-the-shelf software is not enough
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Early in Vogels' time at Amazon, the relational database cluster overloaded on the peak shopping day of the holiday season. A latent bug took customer data storage down for a full day and cost the company millions of dollars.
+- Analyzing the workload showed that about 70% of queries were simple key-value lookups (such as fetching a shopping cart by ID), about 20% touched a single table, and only about 10% really needed relational features.
+- Amazon therefore designed its own distributed key-value store, which became the foundation of Dynamo and DynamoDB.
+- Lesson: at extreme scale, depending on off-the-shelf software can be an operational risk, so core problems may call for purpose-built technology.
 
-#### Transitioning to modern application architecture – Microservices
+#### Four pillars of operational excellence
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- **Measure at the 99.9th percentile (P99.9):** the median hides the worst experiences, so optimizing the tail lifts the whole performance curve.
+- **Everything fails all the time:** design so that losing one or two data centers does not interrupt the service.
+- **GameDays:** deliberately disconnect production data centers to test automated failover and automated data re-synchronization, with no manual steps.
+- **Pay-as-you-go:** AWS removed long-term upfront contracts, so the provider must earn the customer's business every day.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### The “Renaissance Developer”
 
-#### Domain-Driven Design (DDD)
+Vogels argued that developers stay relevant by evolving. He described five traits:
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+- **Curiosity and continuous learning:** languages and frameworks keep changing, so learning never ends.
+- **Systems thinking:** see the whole picture and how services interact at scale, not just one isolated module.
+- **Ownership:** AI can generate code, but the engineer remains responsible for bugs, security, and architectural integrity in production.
+- **T-shaped expertise:** deep knowledge in one core area plus broad knowledge of neighboring areas such as UI, business logic, and databases.
+- **Communication:** finding the real business problem behind a request and explaining trade-offs, for example the cost difference between 99.99% and 99% uptime.
 
-#### Event-Driven Architecture
+#### AI as a catalyst, humans as the core
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+- AI has shortened prototyping from weeks to hours.
+- Vogels compared AI to an imprecise, natural-language compiler: its output still needs human review for security risks, edge cases, and efficiency.
+- AI handles repetitive work well; judgment, creativity, empathy, and professional pride remain human.
+- He closed with a warning against complacency, quoting Grace Hopper: “The most dangerous phrase in the language is, ‘We’ve always done it this way.’”
 
-#### Compute Evolution
+### Lessons Learned
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+- AI does not replace engineers; it raises the bar for systems thinking and ownership.
+- Design for failure from the start instead of assuming the system will not break.
+- Measure performance at the tail of the distribution, not only the average.
+- Technical people must be able to explain trade-offs and costs to the business side.
+- Sustainable career growth comes from continuous learning, not from fearing automation.
 
-#### Amazon Q Developer
+### Application to Work
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- It helps me be more thorough when reviewing code written by AI, and it opened up a different perspective on this industry.
 
-### Key Takeaways
+#### Photos from the event
 
-#### Design Mindset
+![Figure 4.1.1. Taking a photo with fellow FCAJ interns at the event](/images/4-EventParticipated/4.1-Event1/event1-group-photo.jpg)
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+![Figure 4.1.2. Dr. Werner Vogels speaking at the Fireside Chat](/images/4-EventParticipated/4.1-Event1/event1-fireside-chat.webp)
 
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, the event gave me a clearer view of what it takes to stay a valuable engineer in the AI era: keep learning, think in systems, and take ownership of the code I ship.
