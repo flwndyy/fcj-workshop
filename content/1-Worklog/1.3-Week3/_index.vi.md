@@ -20,6 +20,77 @@ pre: " <b> 1.3. </b> "
 | 5 | - **Thực hành:** cấu hình route table và security group | 01/10/2026 | 01/10/2026 | <https://000003.awsfcaj.com/> |
 | 6 | - Tổng kết và ghi chú | 02/10/2026 | 02/10/2026 |  |
 
+### Nội dung chi tiết theo từng ngày:
+
+#### 📌 Thứ 2 (28/09/2026) - Kiến thức nền tảng về VPC
+
+* **Hôm nay đã làm gì?**
+  + Tìm hiểu VPC là gì, CIDR block và cách chia mạng thành các subnet.
+  + Phân biệt public subnet và private subnet.
+
+*[Chèn hình ảnh tại đây.]*
+
+* **Khó khăn gặp phải & cách giải quyết:**
+  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+
+---
+
+#### 📌 Thứ 3 (29/09/2026) - Gateway và bảo mật mạng
+
+* **Hôm nay đã làm gì?**
+  + Tìm hiểu Internet Gateway, NAT Gateway và route table.
+  + So sánh Security Group (stateful) với Network ACL (stateless).
+
+*[Chèn hình ảnh tại đây.]*
+
+* **Khó khăn gặp phải & cách giải quyết:**
+  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+
+---
+
+#### 📌 Thứ 4 (30/09/2026) - Thực hành: xây dựng VPC
+
+* **Hôm nay đã làm gì?**
+  + Tạo VPC với public subnet và private subnet theo lab.
+  + Tạo và gắn Internet Gateway.
+
+*[Chèn hình ảnh tại đây.]*
+
+* **Khó khăn gặp phải & cách giải quyết:**
+  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+
+---
+
+#### 📌 Thứ 5 (01/10/2026) - Thực hành: route table và security group
+
+* **Hôm nay đã làm gì?**
+  + Cấu hình route table cho public subnet và private subnet.
+  + Cấu hình security group để kiểm soát lưu lượng vào và ra.
+
+*[Chèn hình ảnh tại đây.]*
+
+* **Khó khăn gặp phải & cách giải quyết:**
+  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+
+---
+
+#### 📌 Thứ 6 (02/10/2026) - Tổng kết và ghi chú
+
+* **Hôm nay đã làm gì?**
+  + Tổng hợp kiến thức đã học trong tuần và sắp xếp ghi chú.
+  + Viết worklog và dọn dẹp tài nguyên thử nghiệm để tránh phát sinh chi phí.
+
+*[Chèn hình ảnh tại đây.]*
+
+* **Khó khăn gặp phải & cách giải quyết:**
+  + *(Ghi các khó khăn và cách xử lý tại đây.)*
+
+---
+
 ### Kết quả đạt được tuần 3:
 
-* ...
+* Hiểu các thành phần của VPC: CIDR block, subnet, route table, Internet Gateway và NAT Gateway.
+* Phân biệt public subnet và private subnet cùng cách định tuyến lưu lượng của từng loại.
+* Tạo VPC với public subnet, private subnet và gắn Internet Gateway.
+* Cấu hình route table và security group để kiểm soát lưu lượng vào và ra.
+* Hiểu sự khác nhau giữa Security Group (stateful) và Network ACL (stateless).
