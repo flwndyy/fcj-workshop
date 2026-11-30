@@ -16,8 +16,8 @@ pre: " <b> 1.9. </b> "
 | --- | --- | --- | --- | --- |
 | 2 | - Tìm hiểu ElastiCache: Redis/Memcached và các chiến lược caching | 09/11/2026 | 09/11/2026 | <https://000061.awsfcaj.com/> |
 | 3 | - **Thực hành:** lab ElastiCache - tạo cache cluster và kết nối từ EC2 | 10/11/2026 | 10/11/2026 | <https://000061.awsfcaj.com/> |
-| 4 | - Tìm hiểu CloudFront: distribution, origin và cache behavior | 11/11/2026 | 11/11/2026 | <https://000061.awsfcaj.com/> |
-| 5 | - **Thực hành:** lab CloudFront - phân phối nội dung từ S3 | 12/11/2026 | 12/11/2026 | <https://000061.awsfcaj.com/> |
+| 4 | - Tìm hiểu CloudFront: distribution, origin và cache behavior | 11/11/2026 | 11/11/2026 | <https://000094.awsfcaj.com/> |
+| 5 | - **Thực hành:** lab CloudFront - phân phối nội dung từ S3 | 12/11/2026 | 12/11/2026 | <https://000094.awsfcaj.com/> |
 | 6 | - Tổng kết và ghi chú | 13/11/2026 | 13/11/2026 |  |
 
 ### Kết quả đạt được tuần 9:
